@@ -1,8 +1,6 @@
-# Raw Neural Network wiki!
-
 In this wiki, you'll find detailed explanations covering different types of trainable layers, activation functions, loss functions, optimizers, regularization techniques, and normalization methods commonly used in neural network design and training. Each page demonstrates how class functions, providing insights into their roles and functionalities in neural network architecture and training processes.
 
-### Summary:
+**Summary**:
 * [Trainable layers](#trainable-layers)
 * [Activation functions layers](#activation-functions)
 * [Loss functions](#loss-functions)
