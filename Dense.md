@@ -1,4 +1,4 @@
-```
+```python
 class Dense(input_size: int, output_size: int, include_bias: bool = True,
             weights_regularizer_l1: float = 0, weights_regularizer_l2: float = 0,
             bias_regularizer_l1: float = 0, bias_regularizer_l2: float = 0)
@@ -6,7 +6,7 @@ class Dense(input_size: int, output_size: int, include_bias: bool = True,
 
 A dense layer, also known as a fully connected layer, connects every neuron in one layer to every neuron in the next layer.
 
-```
+```python
 dense_layer = Dense(2, 32)
 inputs = np.random.randn(4, 2)
 outputs = dense_layer(inputs)
@@ -54,7 +54,7 @@ print(outputs.shape)
 
 ### forward
 
-```
+```python
 def forward(self, inputs: np.ndarray) -> np.ndarray:
 ```
 
@@ -76,7 +76,7 @@ $$y = x \cdot W$$
 
 #### Example
 
-```
+```python
 dense_layer = Dense(2, 32)
 inputs = np.random.randn(4, 2)
 outputs = dense_layer.forward(inputs)
@@ -89,7 +89,7 @@ print(outputs.shape)
 
 ### backward
 
-```
+```python
 def backward(self, output_gradient: np.ndarray) -> np.ndarray:
 ```
 
@@ -111,7 +111,7 @@ $$\frac{\partial E}{\partial x} = \frac{\partial E}{\partial y} \cdot W^T$$
 
 #### Example
 
-```
+```python
 dense_layer = Dense(2, 32)
 inputs = np.random.randn(4, 2)
 dense_layer.forward(inputs)
@@ -130,7 +130,7 @@ print(input_gradient.shape)
 
 ### get_parameters
 
-```
+```python
 def get_parameters(self) -> dict:
 ```
 
@@ -142,7 +142,7 @@ Return the current state of the layers with its weights and its bias (if they ar
 
 #### Example
 
-```
+```python
 dense_layer = Dense(2, 4)
 state_dict = dense_layer.get_parameters()
 print(state_dict)
@@ -156,7 +156,7 @@ print(state_dict_without_bias)
 
 ### set_parameters
 
-```
+```python
 def set_parameters(self, state_dict):
 ```
 
@@ -168,7 +168,7 @@ Adjust the layer's current parameters using the provided dictionary.
 
 #### Example
 
-```
+```python
 dense_layer_1 = Dense(2, 4)
 ...
 state_dict_1 = dense_layer_1.get_parameters()
@@ -188,7 +188,7 @@ print(current_state_dict)
 
 ### \_\_call\_\_
 
-```
+```python
 def __call__(self, X: np.ndarray) -> np.ndarray:
     return self.forward(X)
 ```
@@ -197,7 +197,7 @@ Enable the layer to be called directly to streamline coding. It performs the for
 
 #### Example
 
-```
+```python
 dense_layer = Dense(2, 32)
 inputs = np.random.randn(4, 2)
 outputs = dense_layer(inputs)
