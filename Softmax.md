@@ -36,15 +36,15 @@ $$\text{Softmax}(x_i) = \dfrac{e^{x_{i}}}{\sum\limits_{j=1}^{N} e^{x_{j}}}$$
 
 where $N$ is the number of elements in the input vector.
 
-#### Parameters
+**Parameters**
 
 * **inputs** (np.ndarray) : Input array with shape *(batch_size, input_size)*
 
-#### Returns
+**Returns**
 
 * **outputs** (np.ndarray) : Output array with shape *(batch_size, input_size)*
 
-#### Example
+**Example**
 
 ```python
 softmax = Softmax()
@@ -74,11 +74,11 @@ $$\frac{\partial E}{\partial x} = (y \odot I - (y^T \cdot y)) \cdot \frac{\parti
 
 * **output_gradient** (np.ndarray) : Gradient of the loss with respect to the output array, with shape `(batch_size, input_size)`
 
-#### Returns
+**Returns**
 
 * **input_gradient** (np.ndarray) : Gradient of the loss with respect to the input array, with shape `(batch_size, input_size)`
 
-#### Example
+**Example**
 
 ```python
 softmax = Softmax()
@@ -100,7 +100,7 @@ def __call__(self, X: np.ndarray) -> np.ndarray:
 
 Enable the layer to be called directly to streamline coding. It performs the forward propagation on the layer (see [forward](#forward)) with the given input.
 
-#### Example
+**Example**
 
 ```python
 softmax = Softmax()
