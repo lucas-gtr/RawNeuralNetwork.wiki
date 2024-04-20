@@ -73,7 +73,7 @@ print(loss)
 def backward(self, output_gradient: np.ndarray) -> np.ndarray:
 ```
 
-The backward methods performs the backward propagation throughout the entire model using the gradient of the loss with respect to the predicted values. It normalizes the gradient by the batch size to ensure invariance.
+The backward methods performs the backward propagation throughout all the layers of the model using the gradient of the loss with respect to the predicted values. It initially normalizes the gradient by the batch size to ensure invariance.
 
 $$\frac{\partial E}{\partial \hat{y_i}} = \frac{-2}{N} (y_i - \hat{y_i})$$
 
