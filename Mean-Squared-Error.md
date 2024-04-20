@@ -44,16 +44,16 @@ The forward method computes the Mean Squared Error between predicted and true va
 
 $$E = \frac{1}{N} \sum_{i=1}^{N} (y_i - \hat{y_i})^2$$
 
-#### Parameters
+**Parameters**
 
 * **y_pred** (np.ndarray) : Predicted values with shape `(batch_size, output_size)`
 * **y_true** (np.ndarray) : True values with shape `(batch_size, output_size)`
 
-#### Returns
+**Returns**
 
 * **loss** (np.ndarray) : Mean Squared Error
 
-#### Example
+**Example**
 
 ```python
 mse = MeanSquaredError()
@@ -77,7 +77,7 @@ The backward methods performs the backward propagation throughout the entire mod
 
 $$\frac{\partial E}{\partial \hat{y_i}} = \frac{-2}{N} (y_i - \hat{y_i})$$
 
-#### Example
+**Example**
 
 ```python
 mse = MeanSquaredError()
@@ -98,7 +98,7 @@ def __call__(self, y_pred: np.ndarray, y_true: np.ndarray):
 
 Enable the layer to be called directly to streamline coding. It performs the forward propagation on the layer (see [forward](#forward)) with the given `y_pred` and `y_true`.
 
-#### Example
+**Example**
 
 ```python
 dense_layer = Dense(2, 32)
