@@ -39,8 +39,12 @@ print(outputs.shape)
 ## Variables
 
 * **include_bias** (bool) : Indicates whether bias is included
+* **inputs** (np.ndarray): Inputs of the layer
+* **outputs** (np.ndarray): Outputs of the layer
 * **weights** (np.ndarray) : Weights parameters of the layer
+* **d_weights** (np.ndarray) : Gradient of the loss with respect to the weights
 * **bias** (np.ndarray) : Bias parameters of the layer
+* **d_bias** (np.ndarray) : Gradient of the loss with respect to the bias
 * **weights_regularizer_l1** (float) : L1 regularization factor for weights
 * **weights_regularizer_l2** (float) : L2 regularization factor for weights
 * **bias_regularizer_l1** (float) : L1 regularization factor for bias
