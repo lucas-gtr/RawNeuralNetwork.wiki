@@ -70,7 +70,7 @@ $$\frac{\partial \text{Softmax}(x_i)}{\partial x_j} = \begin{cases}
 By computing the gradient for each $i$ and $j$, with $I$ the identity matrix and $y$ the output of the softmax layer, we obtain :
 $$\frac{\partial E}{\partial x} = (y \odot I - (y^T \cdot y)) \cdot \frac{\partial E}{\partial y}$$
 
-#### Parameters
+**Parameters**
 
 * **output_gradient** (np.ndarray) : Gradient of the loss with respect to the output array, with shape `(batch_size, input_size)`
 
