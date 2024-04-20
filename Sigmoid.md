@@ -1,10 +1,10 @@
-```
+```python
 class Sigmoid():
 ```
 
 The Sigmoid function is a non-linear activation function that squashes input values between 0 and 1, useful in models of binary classification.
 
-```
+```python
 sigmoid = Sigmoid()
 inputs = np.random.randn(4, 1)
 outputs = sigmoid(inputs)
@@ -26,7 +26,7 @@ outputs = sigmoid(inputs)
 
 ### forward
 
-```
+```python
 def forward(self, inputs: np.ndarray) -> np.ndarray:
 ```
 
@@ -44,7 +44,7 @@ $${\sigma(x)} = \dfrac{1}{1+e^{-x}}$$
 
 #### Example
 
-```
+```python
 sigmoid = Sigmoid()
 inputs = np.random.randn(4, 1)
 outputs = sigmoid.forward(inputs)
@@ -54,7 +54,7 @@ outputs = sigmoid.forward(inputs)
 
 ### backward
 
-```
+```python
 def backward(self, output_gradient: np.ndarray) -> np.ndarray:
 ```
 
@@ -72,7 +72,7 @@ $${\sigma'(x)} = {\sigma(x)}*(1 - {\sigma(x)})$$
 
 #### Example
 
-```
+```python
 sigmoid = Sigmoid()
 inputs = np.random.randn(4, 1)
 sigmoid(inputs)
@@ -85,7 +85,7 @@ input_gradient = sigmoid.backward(output_gradient)
 
 ### \_\_call\_\_
 
-```
+```python
 def __call__(self, X: np.ndarray) -> np.ndarray:
     return self.forward(X)
 ```
@@ -94,7 +94,7 @@ Enable the layer to be called directly to streamline coding. It performs the for
 
 #### Example
 
-```
+```python
 sigmoid = Sigmoid()
 inputs = np.random.randn(4, 1)
 outputs = sigmoid(inputs)
