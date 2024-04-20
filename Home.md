@@ -38,7 +38,7 @@ Loss functions quantify the difference between the predicted output of a neural 
 
 | Function  | Description |
 |-----------|-----------|
-| [Mean Squared Error](MeanSquaredError) | Measures the average squared difference between predictions and ground truth, commonly used in regression tasks. |
+| [Mean Squared Error](Mean-Squared-Error) | Measures the average squared difference between predictions and ground truth, commonly used in regression tasks. |
 | Mean Absolute Error | Computes the average absolute difference between predictions and ground truth. |
 | Binary Cross Entropy | Measures the binary classification loss between true labels and predicted probabilities. |
 | Categorical Cross Entropy | Calculates the cross-entropy loss between true labels and predicted probabilities for multi-class classification tasks. |
