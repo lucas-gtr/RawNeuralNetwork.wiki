@@ -5,13 +5,9 @@ class Softmax():
 The Softmax function is a type of non-linear activation function that converts a vector of real numbers into a probability distribution over multiple classes.
 
 ```
-relu = ReLU()
-inputs = np.array([[1, -2, 3], [-1, 2, -3]])
-outputs = relu(inputs)
-
-print(outputs)
-> [[1 0 3]
-   [0 2 0]]
+softmax = Softmax()
+inputs = np.random.randn(4, 6)
+outputs = softmax(inputs)
 ```
 
 **Summary**:
@@ -38,6 +34,7 @@ The forward method computes the output of the Softmax layer given an input array
 
 $$\text{Softmax}(x_i) = \dfrac{e^{x_{i}}}{\sum\limits_{j=1}^{N} e^{x_{j}}}$$
 
+where $N$ is the number of elements in the input vector.
 
 #### Parameters
 
@@ -50,13 +47,9 @@ $$\text{Softmax}(x_i) = \dfrac{e^{x_{i}}}{\sum\limits_{j=1}^{N} e^{x_{j}}}$$
 #### Example
 
 ```
-relu = ReLU()
-inputs = np.array([[1, -2, 3], [-1, 2, -3]])
-outputs = relu.forward(inputs)
-
-print(outputs)
-> [[1 0 3]
-   [0 2 0]]
+softmax = Softmax()
+inputs = np.random.randn(4, 6)
+outputs = softmax.forward(inputs)
 ```
 
 ***
@@ -67,12 +60,15 @@ print(outputs)
 def backward(self, output_gradient: np.ndarray) -> np.ndarray:
 ```
 
-The backward method computes the gradient of the loss with respect to the inputs of the ReLU layer.
+The backward method computes the gradient of the loss with respect to the inputs of the Softmax layer.
 
-$$\frac{\partial E}{\partial x} = \begin{cases}
-    \frac{\partial E}{\partial y},& \text{if } x > 0\\
-    0,              & \text{otherwise}
+$$\frac{\partial \text{Softmax}(x_i)}{\partial x_j} = \begin{cases}
+    \text{Softmax}(x_i) * (1 - \text{Softmax}(x_i)),& \text{if } i = j\\
+    -\text{Softmax}(x_i) * \text{Softmax}(x_j),              & \text{otherwise}
 \end{cases}$$
+
+By computing the gradient for each $i$ and $j$, with $I$ the identity matrix and $y$ the output of the softmax layer, we obtain :
+$$\frac{\partial E}{\partial x} = (y \odot I - (y^T \cdot y)) \cdot \frac{\partial E}{\partial y}$$
 
 #### Parameters
 
@@ -85,16 +81,12 @@ $$\frac{\partial E}{\partial x} = \begin{cases}
 #### Example
 
 ```
-relu = ReLU()
-inputs = np.array([[1, -2, 3], [-1, 2, -3]])
-relu(inputs)
+softmax = Softmax()
+inputs = np.random.randn(4, 6)
+softmax(inputs)
 
-output_gradient = np.array([[1, 2, 3], [4, 5, 6]])
-input_gradient = relu.backward(output_gradient)
-
-print(input_gradient)
-> [[1 0 3]
-   [0 5 0]]
+output_gradient = np.random.randn(4, 6)
+input_gradient = softmax.backward(output_gradient)
 ```
 
 ***
@@ -111,11 +103,7 @@ Enable the layer to be called directly to streamline coding. It performs the for
 #### Example
 
 ```
-relu = ReLU()
-inputs = np.array([[1, -2, 3], [-1, 2, -3]])
-outputs = relu(inputs)
-
-print(outputs)
-> [[1 0 3]
-   [0 2 0]]
+softmax = Softmax()
+inputs = np.random.randn(4, 6)
+outputs = softmax(inputs)
 ```
