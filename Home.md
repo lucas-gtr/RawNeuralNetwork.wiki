@@ -24,13 +24,13 @@ Activation functions introduce non-linearity into neural networks, allowing them
 
 | Function | Description |
 |-----------|-----------|
-| ReLU   | Rectified Linear Unit, an activation function that outputs the input if it is positive, otherwise outputs zero. |
-| Softmax   | Softmax function normalizes the output of a network into a probability distribution over predicted classes, often used in classification tasks. |
-| Sigmoid   | Sigmoid function squashes the input values between 0 and 1, commonly used for binary classification tasks. |
-| TanH   | _Soon..._ |
-| Leaky ReLU   | _Soon..._ |
-| ELU   | _Soon..._ |
-| SELU   | _Soon..._ |
+| [ReLU](ReLU)   | Rectified Linear Unit, an activation function that outputs the input if it is positive, otherwise outputs zero. |
+| [Softmax](Softmax)   | Softmax function normalizes the output of a network into a probability distribution over predicted classes, often used in classification tasks. |
+| [Sigmoid](Sigmoid)   | Sigmoid function squashes the input values between 0 and 1, commonly used for binary classification tasks. |
+| TanH   | _Not available yet..._ |
+| Leaky ReLU   | _Not available yet..._ |
+| ELU   | _Not available yet..._ |
+| SELU   | _Not available yet..._ |
 
 ## Loss functions
 
@@ -42,9 +42,9 @@ Loss functions quantify the difference between the predicted output of a neural 
 | Mean Absolute Error | Computes the average absolute difference between predictions and ground truth. |
 | Binary Cross Entropy | Measures the binary classification loss between true labels and predicted probabilities. |
 | Categorical Cross Entropy | Calculates the cross-entropy loss between true labels and predicted probabilities for multi-class classification tasks. |
-| NLL Loss | _Soon..._ |
-| Weighted Cross Entropy | _Soon..._ |
-| Huber Loss | _Soon..._ |
+| NLL Loss | _Not available yet..._ |
+| Weighted Cross Entropy | _Not available yet..._ |
+| Huber Loss | _Not available yet..._ |
 
 ## Optimizers
 
@@ -64,8 +64,8 @@ Regularization techniques are used to prevent overfitting in neural networks, wh
 | Regularization | Description |
 |-----------|-----------|
 | Dropout | A regularization technique where randomly selected neurons are ignored during training to prevent overfitting. |
-| L1 Regularization | _Soon..._ |
-| L2 Regularization | _Soon..._ |
+| L1 Regularization | _Not available yet..._ |
+| L2 Regularization | _Not available yet..._ |
 
 ## Normalization
 
@@ -73,7 +73,7 @@ Normalization techniques adjust the scale and distribution of input data or inte
 
 | Layer      | Description |
 |------------|------------|
-| LayerNorm | _Soon..._ |
-| InstanceNorm | _Soon..._ |
-| BatchNorm | _Soon..._ |
-| GroupNorm | _Soon..._ |
+| LayerNorm | _Not available yet..._ |
+| InstanceNorm | _Not available yet..._ |
+| BatchNorm | _Not available yet..._ |
+| GroupNorm | _Not available yet..._ |
