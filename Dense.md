@@ -54,11 +54,11 @@ print(outputs.shape)
 def forward(self, inputs: np.ndarray) -> np.ndarray:
 ```
 
-The forward method computes the output of the dense layer given an input array:
+The forward method computes the output of the dense layer given an input array. If `include_bias` is set to False, the bias term is excluded from the computation.
 
 $$y = x \cdot W + b$$
 
-or if *incluse_bias = False*:
+or:
 
 $$y = x \cdot W$$ 
 
@@ -83,7 +83,7 @@ print(outputs.shape)
 
 ***
 
-### bawkward
+### backward
 
 ```
 def backward(self, output_gradient: np.ndarray) -> np.ndarray:
@@ -189,7 +189,7 @@ def __call__(self, X: np.ndarray) -> np.ndarray:
     return self.forward(X)
 ```
 
-Perform the forward propagation on the layer to streamline coding (see [forward](#forward)).
+Enable the layer to be called directly to streamline coding. It performs the forward propagation on the layer (see [forward](#forward)) with the given input.
 
 #### Example
 
