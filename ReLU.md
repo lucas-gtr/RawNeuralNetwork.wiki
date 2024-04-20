@@ -1,10 +1,10 @@
-```
+```python
 class ReLU():
 ```
 
 The ReLU (Rectified Linear Unit) function is a non-linear activation function that replaces all the negative values with 0.
 
-```
+```python
 relu = ReLU()
 inputs = np.array([[1, -2, 3], [-1, 2, -3]])
 outputs = relu(inputs)
@@ -30,7 +30,7 @@ print(outputs)
 
 ### forward
 
-```
+```python
 def forward(self, inputs: np.ndarray) -> np.ndarray:
 ```
 
@@ -48,7 +48,7 @@ $$y = \text{max}(0, x)$$
 
 #### Example
 
-```
+```python
 relu = ReLU()
 inputs = np.array([[1, -2, 3], [-1, 2, -3]])
 outputs = relu.forward(inputs)
@@ -62,7 +62,7 @@ print(outputs)
 
 ### backward
 
-```
+```python
 def backward(self, output_gradient: np.ndarray) -> np.ndarray:
 ```
 
@@ -83,7 +83,7 @@ $$\frac{\partial E}{\partial x} = \begin{cases}
 
 #### Example
 
-```
+```python
 relu = ReLU()
 inputs = np.array([[1, -2, 3], [-1, 2, -3]])
 relu(inputs)
@@ -100,7 +100,7 @@ print(input_gradient)
 
 ### \_\_call\_\_
 
-```
+```python
 def __call__(self, X: np.ndarray) -> np.ndarray:
     return self.forward(X)
 ```
@@ -109,7 +109,7 @@ Enable the layer to be called directly to streamline coding. It performs the for
 
 #### Example
 
-```
+```python
 relu = ReLU()
 inputs = np.array([[1, -2, 3], [-1, 2, -3]])
 outputs = relu(inputs)
