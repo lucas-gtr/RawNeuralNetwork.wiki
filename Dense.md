@@ -66,15 +66,15 @@ or:
 
 $$y = x \cdot W$$ 
 
-#### Parameters
+**Parameters**
 
 * **inputs** (np.ndarray) : Input array with shape *(batch_size, input_size)*
 
-#### Returns
+**Returns**
 
 * **outputs** (np.ndarray) : Output array with shape *(batch_size, output_size)*
 
-#### Example
+**Example**
 
 ```python
 dense_layer = Dense(2, 32)
@@ -101,15 +101,15 @@ $$\frac{\partial E}{\partial b} = \frac{\partial E}{\partial y}$$
 
 $$\frac{\partial E}{\partial x} = \frac{\partial E}{\partial y} \cdot W^T$$
 
-#### Parameters
+**Parameters**
 
 * **output_gradient** (np.ndarray) : Gradient of the loss with respect to the output array, with shape `(batch_size, output_size)`
 
-#### Returns
+**Returns**
 
 * **input_gradient** (np.ndarray) : Gradient of the loss with respect to the input array, with shape `(batch_size, input_size)`
 
-#### Example
+**Example**
 
 ```python
 dense_layer = Dense(2, 32)
@@ -136,11 +136,11 @@ def get_parameters(self) -> dict:
 
 Return the current state of the layers with its weights and its bias (if they are included)
 
-#### Returns
+**Returns**
 
 * **state_dict** (dict) : State dict with the parameters of the model. The keys of the dict are `weights` and `bias` (if included in the layer)
 
-#### Example
+**Example**
 
 ```python
 dense_layer = Dense(2, 4)
@@ -162,11 +162,11 @@ def set_parameters(self, state_dict):
 
 Adjust the layer's current parameters using the provided dictionary.
 
-#### Parameters
+**Parameters**
 
 * **state_dict** (dict) : State dict with the parameters to set. The keys of the dict are `weights` and `bias` (if included in the layer)
 
-#### Example
+**Example**
 
 ```python
 dense_layer_1 = Dense(2, 4)
@@ -195,7 +195,7 @@ def __call__(self, X: np.ndarray) -> np.ndarray:
 
 Enable the layer to be called directly to streamline coding. It performs the forward propagation on the layer (see [forward](#forward)) with the given input.
 
-#### Example
+**Example**
 
 ```python
 dense_layer = Dense(2, 32)
