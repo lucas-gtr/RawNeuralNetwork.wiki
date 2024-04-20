@@ -1,10 +1,10 @@
-```
+```python
 class Softmax():
 ```
 
 The Softmax function is a type of non-linear activation function that converts a vector of real numbers into a probability distribution over multiple classes.
 
-```
+```python
 softmax = Softmax()
 inputs = np.random.randn(4, 6)
 outputs = softmax(inputs)
@@ -26,7 +26,7 @@ outputs = softmax(inputs)
 
 ### forward
 
-```
+```python
 def forward(self, inputs: np.ndarray) -> np.ndarray:
 ```
 
@@ -46,7 +46,7 @@ where $N$ is the number of elements in the input vector.
 
 #### Example
 
-```
+```python
 softmax = Softmax()
 inputs = np.random.randn(4, 6)
 outputs = softmax.forward(inputs)
@@ -56,7 +56,7 @@ outputs = softmax.forward(inputs)
 
 ### backward
 
-```
+```python
 def backward(self, output_gradient: np.ndarray) -> np.ndarray:
 ```
 
@@ -80,7 +80,7 @@ $$\frac{\partial E}{\partial x} = (y \odot I - (y^T \cdot y)) \cdot \frac{\parti
 
 #### Example
 
-```
+```python
 softmax = Softmax()
 inputs = np.random.randn(4, 6)
 softmax(inputs)
@@ -93,7 +93,7 @@ input_gradient = softmax.backward(output_gradient)
 
 ### \_\_call\_\_
 
-```
+```python
 def __call__(self, X: np.ndarray) -> np.ndarray:
     return self.forward(X)
 ```
@@ -102,7 +102,7 @@ Enable the layer to be called directly to streamline coding. It performs the for
 
 #### Example
 
-```
+```python
 softmax = Softmax()
 inputs = np.random.randn(4, 6)
 outputs = softmax(inputs)
