@@ -34,15 +34,15 @@ The forward method computes the output of the Sigmoid layer given an input array
 
 $${\sigma(x)} = \dfrac{1}{1+e^{-x}}$$
 
-#### Parameters
+**Parameters**
 
 * **inputs** (np.ndarray) : Input array with shape *(batch_size, input_size)*
 
-#### Returns
+**Returns**
 
 * **outputs** (np.ndarray) : Output array with shape *(batch_size, input_size)*
 
-#### Example
+**Example**
 
 ```python
 sigmoid = Sigmoid()
@@ -62,15 +62,15 @@ The backward method computes the gradient of the loss with respect to the inputs
 
 $${\sigma'(x)} = {\sigma(x)}*(1 - {\sigma(x)})$$
 
-#### Parameters
+**Parameters**
 
 * **output_gradient** (np.ndarray) : Gradient of the loss with respect to the output array, with shape `(batch_size, input_size)`
 
-#### Returns
+**Returns**
 
 * **input_gradient** (np.ndarray) : Gradient of the loss with respect to the input array, with shape `(batch_size, input_size)`
 
-#### Example
+**Example**
 
 ```python
 sigmoid = Sigmoid()
@@ -92,7 +92,7 @@ def __call__(self, X: np.ndarray) -> np.ndarray:
 
 Enable the layer to be called directly to streamline coding. It performs the forward propagation on the layer (see [forward](#forward)) with the given input.
 
-#### Example
+**Example**
 
 ```python
 sigmoid = Sigmoid()
