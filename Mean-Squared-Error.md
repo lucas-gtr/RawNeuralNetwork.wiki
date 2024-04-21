@@ -101,10 +101,11 @@ Enable the layer to be called directly to streamline coding. It performs the for
 **Example**
 
 ```python
-dense_layer = Dense(2, 32)
-inputs = np.random.randn(4, 2)
-outputs = dense_layer(inputs)
-print(outputs.shape)
+mse = MeanSquaredError()
+y_pred = np.array([[0.9], [2.1], [1.7]])
+y_true = np.array([[1], [2], [3]])
+loss = mse(y_pred, y_true)
 
-> (4, 32)
+print(loss)
+> 0.57
 ```
