@@ -47,8 +47,8 @@ $$E = - (y * ln(\hat{y}) + (1 - y) * ln(1 - \hat{y}))$$
 
 **Parameters**
 
-* **y_pred** (np.ndarray) : Predicted values with shape `(batch_size, output_size)`
-* **y_true** (np.ndarray) : True values with shape `(batch_size, output_size)`. If `output_size` = 1, true values shape can be `(batch_size)`
+* **y_pred** (np.ndarray) : Predicted probabilities with shape `(batch_size, 1)`
+* **y_true** (np.ndarray) : Index of true probabilities with shape `(batch_size, 1)`. The shape can be `(batch_size)`
 
 **Returns**
 
