@@ -51,7 +51,7 @@ $$E = \frac{1}{N} \sum_{i=1}^{N} |y_i - \hat{y_i}|$$
 
 **Returns**
 
-* **loss** (np.ndarray) : Mean Absolute Error
+* **loss** (float) : Mean Absolute Error
 
 **Example**
 
