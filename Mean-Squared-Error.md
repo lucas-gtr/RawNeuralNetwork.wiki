@@ -51,7 +51,7 @@ $$E = \frac{1}{N} \sum_{i=1}^{N} (y_i - \hat{y_i})^2$$
 
 **Returns**
 
-* **loss** (np.ndarray) : Mean Squared Error
+* **loss** (float) : Mean Squared Error
 
 **Example**
 
